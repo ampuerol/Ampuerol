@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hola 👋, soy Ampuerol
 
-<!--
-**ampuerol/Ampuerol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Bienvenido(a) a mi perfil de GitHub! Soy un desarrollador apasionado por crear soluciones increíbles y aprender nuevas tecnologías.
 
-Here are some ideas to get you started:
+### 🚀 Sobre mí
+- 🔭 Actualmente trabajando en proyectos de desarrollo de software.
+- 🌱 Siempre aprendiendo y mejorando mis habilidades técnicas.
+- 👯 Abierto a colaborar en proyectos interesantes y de código abierto.
+- 💬 Pregúntame sobre desarrollo, buenas prácticas y programación.
+- 📫 Cómo contactarme: Siéntete libre de abrir un issue en cualquiera de mis repositorios públicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Habilidades y Herramientas
+_¡Explora mis repositorios para ver las tecnologías con las que trabajo!_
+
+---
+⭐️ De **ampuerol/Ampuerol**
